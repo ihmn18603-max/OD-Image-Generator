@@ -179,14 +179,14 @@
     "tag": "troubled brow",
     "label": "眉上げ",
     "category": "eyebrows",
-    "prompt": "(raised eyebrows)"
+    "prompt": "(raised eyebrows:1.2)"
   },
   {
     "id": "emo-eyebrow2",
     "tag": "furrowed brow",
     "label": "ひそめ眉",
     "category": "eyebrows",
-    "prompt": "(furrowed brow)"
+    "prompt": "(furrowed brow:1.2)"
   },
   {
     "id": "emo-smile1",
@@ -235,14 +235,14 @@
     "tag": "blushing",
     "label": "赤面した頬",
     "category": "cheeks",
-    "prompt": "(blushing cheeks)"
+    "prompt": "(blushing cheeks:1.2)"
   },
   {
     "id": "emo-cheek2",
     "tag": "full-face blush",
     "label": "顔全体が赤い",
     "category": "cheeks",
-    "prompt": "(full-face blush)"
+    "prompt": "(full-face blush:1.2)"
   },
   {
     "id": "emo-sp1",
